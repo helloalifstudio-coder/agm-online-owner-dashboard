@@ -1,0 +1,16 @@
+{
+  "name": "agm-online-owner-dashboard",
+  "version": "2.5.0",
+  "private": true,
+  "description": "Standalone AGM Online Owner Dashboard — Live Dual-DB Cloud Analytics, GSTR-1 Compliance, Retail Audit & Remote Showroom Monitor (Powered by Alif Growth Media)",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/verify-dashboard.js",
+    "verify": "node scripts/verify-dashboard.js"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
+}
