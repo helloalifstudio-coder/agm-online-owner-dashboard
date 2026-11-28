@@ -2089,9 +2089,14 @@
                     <button type="button" class="erp-hamburger-btn" id="btn-erp-menu" title="Open Navigation Menu" onclick="toggleFloatingSidebar(event)">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
                     </button>
-                    <div class="topbar-title" id="topbar-title">Overview</div>
+                    <div class="topbar-title" id="topbar-title">AGM Online Owner Dashboard</div>
                 </div>
-                <div class="topbar-actions" id="topbar-context-actions"></div>
+                <div class="topbar-actions" id="topbar-context-actions" style="display:flex;align-items:center;gap:8px;-webkit-app-region:no-drag;">
+                    <button type="button" class="btn btn-xs" onclick="openSystemSetupWizard()">Setup &amp; Sync Wizard</button>
+                    <button type="button" class="btn btn-xs" onclick="openRetailOpsModal('rtab-returns')">Retail Audit (Returns / Shifts / GRN)</button>
+                    <button type="button" class="btn btn-xs" onclick="downloadGstr1Json()">Export GSTR-1 JSON</button>
+                    <button type="button" class="btn btn-xs btn-dark" onclick="openSettingsTab('stab-cloud')">Dual-DB Cloud Health</button>
+                </div>
             </header>
 
             <main class="content-area">
